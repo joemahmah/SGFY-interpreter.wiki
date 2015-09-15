@@ -10,7 +10,7 @@ The following work just like brainfuck:
 * , reads user input from the terminal
 * . prints the current value to the terminal
 * [ is the start of a loop (skips if current value is !0)
-* ] is the end of a loop (jumps back if current value is 0)
+* ] is the end of a loop (jumps back if current value is !0)
 
 
 The following are SGFY constructs:
