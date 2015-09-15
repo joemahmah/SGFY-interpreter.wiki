@@ -1,3 +1,3 @@
 # The SGFY Wiki
 
-Discover how to use the [Interpreter](https://github.com/joemahmah/SGFY-interpreter/wiki/The-Interpreter) or perhaps just read about the [Language](https://github.com/joemahmah/SGFY-interpreter/wiki/The-Language)! SGFY is as easy, if not easier, as brainfuck! 
+Discover how to use the [Interpreter](https://github.com/joemahmah/SGFY-interpreter/wiki/The-Interpreter) or perhaps just read about the [Language](https://github.com/joemahmah/SGFY-interpreter/wiki/The-Language)! SGFY is as easy, if not easier, as brainfuck! If you can't find any information you need on either of those pages, you might have some luck on the [FAQ](https://github.com/joemahmah/SGFY-interpreter/wiki/FAQ)?
