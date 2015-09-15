@@ -1,5 +1,7 @@
 # The SGFY Language
 
+The language is designed to work similar to brainfuck in that you control a "cursor" and will edit values at the current position whenever performing any operations. Unlike brainfuck, SGFY uses a 2-dimensional array to store values meaning one can move both left and right but also up and down. The current size of the workspace is 128x128 with the each axis wrapping around itself. The language also has a few extra manipulation options and will likely get many more in the future.  
+
 The following work just like brainfuck:
 * + increments the current value
 * - decrements the current value
@@ -18,3 +20,9 @@ The following are SGFY constructs:
 * = takes the derivative in respect to x (all values are set to 0 except for 'x' which is set to 1)
 * @ changes what is output when using '.' (two modes exist: char mode and int mode)
 * ~ is the exit character (this interpreter uses this to exit out of live mode)
+
+The following are ideas for SGFY constructs:
+* Something to copy a value from the left
+* Something to copy a value from above
+* If statements (like loops but the equivalent to ']' won't loop)
+* Third dimension
