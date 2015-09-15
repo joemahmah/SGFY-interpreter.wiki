@@ -21,10 +21,10 @@ The following are SGFY constructs:
 * = takes the derivative in respect to x (all values are set to 0 except for 'x' which is set to 1)
 * @ changes what is output when using '.' (two modes exist: char mode and int mode)
 * ~ is the exit character (this interpreter uses this to exit out of live mode)
+* | copies the value directly above the cursor
+* } copies the value directly left of the cursor
 
 
 The following are ideas for SGFY constructs:
-* Something to copy a value from the left
-* Something to copy a value from above
 * If statements (like loops but the equivalent to ']' won't loop)
 * Third dimension
