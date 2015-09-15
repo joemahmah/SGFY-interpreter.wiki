@@ -1,2 +1,2 @@
-# What is SGFY
+## What is SGFY?
 SGFY stands for 'Shit got fucked, yo'. It earned the name 'Sfuck' after the interpreter started to gain some features outside of what can be considered normal for brainfuck. It became SGFY after describing the language as 'shit got fucked'. The 'yo' was added because it seemed to bring something to the name, not sure what but something...
