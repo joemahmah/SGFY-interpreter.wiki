@@ -23,6 +23,7 @@ The following are SGFY constructs:
 * ~ is the exit character (this interpreter uses this to exit out of live mode)
 * | copies the value directly above the cursor
 * } copies the value directly left of the cursor
+* & integrates the value (current value * 'x' + 'c' except if current value is x, in which case current value/2 * x^2 + c)
 
 
 The following are ideas for SGFY constructs:
