@@ -24,7 +24,7 @@ The following are SGFY constructs:
 * } copies the value directly left of the cursor
 * & integrates the value (current value * 'x' + 'c' except if current value is x, in which case current value/2 * x^2 + c)
 
-The ~ character exists but currently is not used. It may be used as a break/exit character
+The ~ character exists but currently is not used. It may be used as a break/exit character.
 
 The following are ideas for SGFY constructs:
 * Functions
